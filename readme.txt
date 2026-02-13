@@ -2,7 +2,7 @@
 Contributors: abdullahsajjad
 Tags: alert bar, notification bar, announcement bar, header bar, notice
 Requires at least: 5.0
-Tested up to: 6.4
+Tested up to: 6.9
 Requires PHP: 7.1
 Stable tag: 1.0.0
 License: GPL-2.0+

@@ -69,6 +69,14 @@ class FAB_Settings {
 		);
 
 		add_settings_field(
+			'fab_enabled',
+			__( 'Enable Alert Bar', 'fast-alert-bar' ),
+			array( $this, 'fab_enabled_callback' ),
+			'fab_settings',
+			'fab_settings_section'
+		);
+
+		add_settings_field(
 			'fab_title',
 			__( 'Alert Content', 'fast-alert-bar' ),
 			array( $this, 'fab_title_callback' ),
@@ -166,6 +174,22 @@ class FAB_Settings {
 	 * @since 1.0.0
 	 */
 	public function fab_settings_section_callback() {
+	}
+
+	/**
+	 * Settings Field - Enable Alert Bar callback
+	 *
+	 * @since 1.0.0
+	 */
+	public function fab_enabled_callback() {
+		$value = isset( $this->fab_settings['enabled'] ) && $this->fab_settings['enabled'] ? '1' : '';
+		?>
+		<label class="fab-checkbox">
+			<input name="fab_settings[enabled]" id="fab_enabled" type="checkbox" value="1" <?php checked( $value, '1' ); ?> />
+			<span class="slider round"></span>
+		</label>
+		<small class="fab-field-description"><?php esc_html_e( 'Turn the alert bar on or off. When disabled, the bar will not appear on your site.', 'fast-alert-bar' ); ?></small>
+		<?php
 	}
 
 	/**
@@ -482,7 +506,13 @@ class FAB_Settings {
 	 * @since 1.0.0
 	 */
 	public function sanitize_settings_fields( array $options ): array {
+		// Checkbox: when unchecked it is not in $_POST, so set explicitly.
+		$options['enabled'] = isset( $options['enabled'] ) && $options['enabled'] ? '1' : '';
+
 		foreach ( $options as $key => $value ) {
+			if ( 'enabled' === $key ) {
+				continue; // Already set above.
+			}
 			if ( 'selected_pages' === $key && is_array( $value ) ) {
 				$options[ $key ] = array_map( 'sanitize_text_field', $value );
 			} elseif ( 'news_title' === $key ) {

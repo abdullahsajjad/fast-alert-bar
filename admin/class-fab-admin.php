@@ -78,6 +78,29 @@ class FAB_Admin {
 	}
 
 	/**
+	 * Add Settings link to the plugin row on the Plugins screen.
+	 *
+	 * @param array $links Existing plugin row links.
+	 * @return array Modified links.
+	 * @since 1.0.0
+	 */
+	public function add_plugin_action_links( $links ) {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return $links;
+		}
+
+		$settings_link = sprintf(
+			'<a href="%s">%s</a>',
+			esc_url( admin_url( 'admin.php?page=fast-alert-bar' ) ),
+			esc_html__( 'Settings', 'fast-alert-bar' )
+		);
+
+		array_unshift( $links, $settings_link );
+
+		return $links;
+	}
+
+	/**
 	 * Adds the Settings Page and subpages in Admin Dashboard
 	 *
 	 * @since 1.0.0

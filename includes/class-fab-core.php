@@ -170,6 +170,7 @@ class FAB_Core {
 		$this->loader->add_action( 'admin_menu', $plugin_admin, 'add_admin_page' );
 		$this->loader->add_action( 'add_meta_boxes', $plugin_admin, 'add_custom_meta_box' );
 		$this->loader->add_action( 'save_post', $plugin_admin, 'save_meta_data' );
+		$this->loader->add_filter( 'plugin_action_links_' . plugin_basename( FAB_PLUGIN_PATH . 'fast-alert-bar.php' ), $plugin_admin, 'add_plugin_action_links' );
 	}
 
 	/**

@@ -67,6 +67,11 @@ class FAB_Public {
 			return;
 		}
 
+		// Respect Enable/Disable setting (default to enabled when not set, for backward compatibility).
+		if ( isset( $fab_settings['enabled'] ) && '1' !== $fab_settings['enabled'] ) {
+			return;
+		}
+
 		// The bar needs at least WYSIWYG content (news_title) to display.
 		$news_title = $fab_settings['news_title'] ?? '';
 		if ( empty( trim( wp_strip_all_tags( $news_title ) ) ) ) {

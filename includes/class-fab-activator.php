@@ -40,6 +40,7 @@ class FAB_Activator {
 		$fab_settings = get_option( 'fab_settings' );
 
 		$fab_defaults = [
+			'enabled'          => '1',
 			'news_title'       => '',
 			'background_color' => '#fb0404',
 			'text_color'       => '#ffffff',
