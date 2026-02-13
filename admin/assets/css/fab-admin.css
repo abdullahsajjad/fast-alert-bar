@@ -1,0 +1,1127 @@
+/**
+ * Alert Bar — Admin Styles
+ *
+ * Admin UI styles for the Fast Alert Bar plugin.
+ *
+ * @since 1.0.0
+ */
+
+/* =============================================
+   Variables & Base
+   ============================================= */
+:root {
+	--fab-primary: #3858e9;
+	--fab-primary-light: #eef1fd;
+	--fab-primary-hover: #2b46c4;
+	--fab-border: #e0e0e0;
+	--fab-border-light: #f0f0f1;
+	--fab-bg-subtle: #f6f7f7;
+	--fab-text: #1d2327;
+	--fab-text-muted: #646970;
+	--fab-card-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+	--fab-card-shadow-hover: 0 4px 12px rgba(0,0,0,.08);
+	--fab-radius: 8px;
+	--fab-radius-sm: 6px;
+}
+
+.fab-wrap {
+	margin: 0;
+	padding: 0 20px 40px 0;
+}
+
+/* =============================================
+   Admin Header
+   ============================================= */
+.fab-admin-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 20px 0 24px;
+	padding: 20px 24px;
+	background: #fff;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius);
+	box-shadow: var(--fab-card-shadow);
+}
+
+.fab-admin-header-inner {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.fab-header-icon {
+	font-size: 28px;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--fab-primary-light);
+	color: var(--fab-primary);
+	border-radius: 10px;
+}
+
+.fab-admin-title {
+	margin: 0 !important;
+	padding: 0 !important;
+	font-size: 22px;
+	font-weight: 700;
+	color: var(--fab-text);
+	line-height: 1.3;
+}
+
+.fab-admin-subtitle {
+	margin: 2px 0 0;
+	font-size: 13px;
+	color: var(--fab-text-muted);
+}
+
+.fab-version-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--fab-primary);
+	background: var(--fab-primary-light);
+	border-radius: 20px;
+	letter-spacing: .3px;
+}
+
+/* =============================================
+   Live Preview
+   ============================================= */
+.fab-preview-wrapper {
+	position: sticky;
+	top: 32px;
+	z-index: 99;
+	margin-bottom: 24px;
+	border-radius: var(--fab-radius);
+	overflow: hidden;
+	box-shadow: var(--fab-card-shadow);
+	border: 1px solid var(--fab-border);
+}
+
+.fab-preview-label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 16px;
+	background: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .6px;
+	color: var(--fab-text-muted);
+	border-bottom: 1px solid var(--fab-border-light);
+}
+
+.fab-preview-label .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+.fab-live-preview {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	position: relative;
+	padding: 0 40px;
+	transition: all .2s ease;
+}
+
+.fab-live-preview-content {
+	line-height: 1.4;
+}
+
+.fab-live-preview-content a {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.fab-live-preview-close {
+	position: absolute;
+	right: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	opacity: .85;
+	line-height: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: default;
+}
+
+/* =============================================
+   Cards
+   ============================================= */
+.fab-card {
+	background: #fff;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius);
+	box-shadow: var(--fab-card-shadow);
+	margin-bottom: 20px;
+	overflow: hidden;
+}
+
+.fab-card-header {
+	padding: 16px 24px;
+	border-bottom: 1px solid var(--fab-border-light);
+	background: var(--fab-bg-subtle);
+}
+
+.fab-card-title {
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--fab-text);
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.fab-card-title .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+	color: var(--fab-primary);
+}
+
+.fab-card-body {
+	padding: 8px 24px 16px;
+}
+
+/* =============================================
+   Form Tables — Custom Styles
+   ============================================= */
+.fab-wrap .form-table,
+.fab-wrap .fab-form-table {
+	border-collapse: separate;
+	border-spacing: 0;
+}
+
+.fab-wrap .form-table th {
+	padding: 20px 20px 20px 0;
+	font-weight: 600;
+	font-size: 13px;
+	color: var(--fab-text);
+	vertical-align: top;
+	width: 180px;
+}
+
+.fab-wrap .form-table td {
+	padding: 16px 0;
+}
+
+.fab-wrap .form-table tr {
+	border-bottom: 1px solid var(--fab-border-light);
+}
+
+.fab-wrap .form-table tr:last-child {
+	border-bottom: none;
+}
+
+/* Override the WP default heading from settings_fields */
+.fab-wrap .fab-settings-content h2 {
+	display: none;
+}
+
+/* =============================================
+   Settings Fields
+   ============================================= */
+
+/* Color field — swatch + text input combo */
+.fab-color-field {
+	display: inline-flex;
+	align-items: center;
+	gap: 0;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius-sm);
+	overflow: hidden;
+	background: #fff;
+	transition: border-color .15s;
+}
+
+.fab-color-field:focus-within {
+	border-color: var(--fab-primary);
+	box-shadow: 0 0 0 1px var(--fab-primary-light);
+}
+
+.fab-color-swatch {
+	width: 38px;
+	height: 38px;
+	padding: 0;
+	border: none;
+	cursor: pointer;
+	flex-shrink: 0;
+	border-right: 1px solid var(--fab-border);
+}
+
+.fab-color-swatch::-webkit-color-swatch-wrapper {
+	padding: 3px;
+}
+
+.fab-color-swatch::-webkit-color-swatch {
+	border: none;
+	border-radius: 3px;
+}
+
+.fab-color-swatch::-moz-color-swatch {
+	border: none;
+	border-radius: 3px;
+}
+
+.fab-color-text {
+	width: 90px;
+	height: 38px;
+	padding: 0 10px;
+	border: none !important;
+	outline: none !important;
+	box-shadow: none !important;
+	font-family: 'SF Mono', Menlo, Consolas, monospace;
+	font-size: 13px;
+	color: var(--fab-text);
+	background: transparent;
+	text-transform: uppercase;
+}
+
+/* Select fields (basic fallback) */
+.fab-wrap select.fab-settings-field {
+	min-width: 280px;
+	height: 38px;
+	padding: 6px 12px;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius-sm);
+	font-size: 13px;
+	color: var(--fab-text);
+	background: #fff;
+}
+
+/* =============================================
+   Fancy Select Component
+   ============================================= */
+.fab-fancy-select {
+	position: relative;
+	display: inline-block;
+	min-width: 280px;
+}
+
+.fab-fancy-select-trigger {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	padding: 10px 14px;
+	background: #fff;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius-sm);
+	cursor: pointer;
+	text-align: left;
+	font-size: 13px;
+	color: var(--fab-text);
+	transition: all .15s;
+}
+
+.fab-fancy-select-trigger:hover {
+	border-color: var(--fab-primary);
+	box-shadow: 0 2px 8px rgba(56,88,233,.08);
+}
+
+.fab-fancy-select.open .fab-fancy-select-trigger {
+	border-color: var(--fab-primary);
+	box-shadow: 0 0 0 2px var(--fab-primary-light);
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+.fab-fancy-select-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	background: var(--fab-primary-light);
+	border-radius: 6px;
+	color: var(--fab-primary);
+	flex-shrink: 0;
+}
+
+.fab-fancy-select-icon .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.fab-fancy-select-label {
+	flex: 1;
+	font-weight: 500;
+}
+
+.fab-fancy-select-arrow {
+	color: var(--fab-text-muted);
+	transition: transform .2s;
+}
+
+.fab-fancy-select-arrow .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
+.fab-fancy-select.open .fab-fancy-select-arrow {
+	transform: rotate(180deg);
+}
+
+.fab-fancy-select-options {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	margin: 0;
+	padding: 6px 0;
+	list-style: none;
+	background: #fff;
+	border: 1px solid var(--fab-primary);
+	border-top: none;
+	border-radius: 0 0 var(--fab-radius-sm) var(--fab-radius-sm);
+	box-shadow: 0 8px 24px rgba(0,0,0,.12);
+	z-index: 100;
+	display: none;
+	max-height: 240px;
+	overflow-y: auto;
+}
+
+.fab-fancy-select.open .fab-fancy-select-options {
+	display: block;
+	animation: fab-dropdown-in .15s ease;
+}
+
+@keyframes fab-dropdown-in {
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.fab-fancy-select-option {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 14px;
+	cursor: pointer;
+	font-size: 13px;
+	color: var(--fab-text);
+	transition: background .1s;
+}
+
+.fab-fancy-select-option:hover {
+	background: var(--fab-primary-light);
+}
+
+.fab-fancy-select-option.selected {
+	background: var(--fab-primary-light);
+	color: var(--fab-primary);
+	font-weight: 600;
+}
+
+.fab-fancy-select-option .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: var(--fab-primary);
+	opacity: .7;
+}
+
+.fab-fancy-select-option.selected .dashicons,
+.fab-fancy-select-option:hover .dashicons {
+	opacity: 1;
+}
+
+/* Field descriptions */
+.fab-field-description {
+	display: block;
+	padding: 6px 0 0 0;
+	font-size: 12px;
+	color: var(--fab-text-muted);
+	line-height: 1.5;
+}
+
+.fab-field-inline-description {
+	font-size: 12px;
+	color: var(--fab-text-muted);
+	margin-left: 8px;
+	vertical-align: middle;
+}
+
+/* =============================================
+   Toggle / Checkbox
+   ============================================= */
+.fab-checkbox {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+}
+
+.fab-checkbox input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.fab-checkbox .slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #c3c4c7;
+	transition: .25s;
+	border-radius: 24px;
+}
+
+.fab-checkbox .slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	transition: .25s;
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(0,0,0,.15);
+}
+
+.fab-checkbox input:checked + .slider {
+	background-color: var(--fab-primary);
+}
+
+.fab-checkbox input:focus + .slider {
+	box-shadow: 0 0 0 2px var(--fab-primary-light);
+}
+
+.fab-checkbox input:checked + .slider:before {
+	transform: translateX(20px);
+}
+
+label.fab-checkbox {
+	min-width: auto;
+}
+
+/* =============================================
+   WYSIWYG Editor
+   ============================================= */
+#wp-fab_news_title-wrap {
+	max-width: 600px;
+	border-radius: var(--fab-radius-sm);
+	overflow: hidden;
+}
+
+/* =============================================
+   Range Slider Fields
+   ============================================= */
+.fab-range-field {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	max-width: 340px;
+}
+
+.fab-range-field input[type="range"] {
+	flex: 1;
+	min-width: 200px;
+	cursor: pointer;
+	accent-color: var(--fab-primary);
+	height: 6px;
+}
+
+.fab-range-value {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 48px;
+	padding: 4px 8px;
+	font-weight: 600;
+	color: var(--fab-primary);
+	background: var(--fab-primary-light);
+	border-radius: 20px;
+	font-size: 12px;
+}
+
+/* =============================================
+   Padding Field
+   ============================================= */
+.fab-padding-field {
+	max-width: 420px;
+}
+
+.fab-padding-inputs {
+	display: flex;
+	align-items: flex-end;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.fab-padding-input-group {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.fab-padding-input-group label {
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .4px;
+	color: var(--fab-text-muted);
+}
+
+.fab-padding-input {
+	width: 60px;
+	height: 38px;
+	padding: 0 8px;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius-sm);
+	font-size: 13px;
+	text-align: center;
+	background: #fff;
+	transition: border-color .15s, box-shadow .15s;
+}
+
+.fab-padding-input:focus {
+	outline: none;
+	border-color: var(--fab-primary);
+	box-shadow: 0 0 0 2px var(--fab-primary-light);
+}
+
+.fab-padding-link-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	padding: 0;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius-sm);
+	background: #fff;
+	cursor: pointer;
+	color: var(--fab-text-muted);
+	transition: all .15s;
+}
+
+.fab-padding-link-btn:hover {
+	background: var(--fab-primary-light);
+	border-color: var(--fab-primary);
+	color: var(--fab-primary);
+}
+
+.fab-padding-link-btn.fab-linked {
+	background: var(--fab-primary);
+	border-color: var(--fab-primary);
+	color: #fff;
+}
+
+.fab-padding-link-btn .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
+/* =============================================
+   Close Icon Field
+   ============================================= */
+.fab-close-icon-field {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.fab-close-icon-preview {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px !important;
+	height: 44px !important;
+	background: #333 !important;
+	border-radius: var(--fab-radius-sm) !important;
+}
+
+.fab-close-icon-field .button {
+	vertical-align: middle;
+	border-radius: var(--fab-radius-sm);
+}
+
+/* =============================================
+   Page Selector
+   ============================================= */
+.fab-pages-selector {
+	border: 1px solid var(--fab-border);
+	background: #fff;
+	border-radius: var(--fab-radius-sm);
+	max-width: 420px;
+	overflow: hidden;
+}
+
+.fab-pages-search-wrap {
+	padding: 10px;
+	border-bottom: 1px solid var(--fab-border-light);
+	background: var(--fab-bg-subtle);
+}
+
+.fab-pages-search-wrap input {
+	width: 100%;
+	min-width: auto !important;
+	box-sizing: border-box;
+	height: 36px;
+	padding: 6px 12px;
+	border: 1px solid var(--fab-border);
+	border-radius: var(--fab-radius-sm);
+	font-size: 13px;
+}
+
+.fab-pages-list {
+	max-height: 260px;
+	overflow-y: auto;
+	padding: 4px 0;
+}
+
+.fab-pages-group-title {
+	margin: 0;
+	padding: 8px 14px 6px;
+	color: var(--fab-text-muted);
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .6px;
+	border-bottom: 1px solid var(--fab-border-light);
+	background: var(--fab-bg-subtle);
+}
+
+.fab-page-item {
+	display: block;
+	padding: 7px 14px;
+	margin: 0;
+	cursor: pointer;
+	font-weight: normal;
+	font-size: 13px;
+	transition: background .12s;
+}
+
+.fab-page-item:hover {
+	background: var(--fab-primary-light);
+}
+
+.fab-page-item input[type="checkbox"] {
+	margin-right: 8px;
+	vertical-align: middle;
+	accent-color: var(--fab-primary);
+}
+
+.fab-pages-actions {
+	padding: 8px 14px;
+	border-top: 1px solid var(--fab-border);
+	background: var(--fab-bg-subtle);
+	font-size: 12px;
+}
+
+.fab-pages-actions a {
+	text-decoration: none;
+	color: var(--fab-primary);
+	font-weight: 600;
+}
+
+.fab-pages-actions a:hover {
+	color: var(--fab-primary-hover);
+}
+
+.fab-pages-actions span {
+	color: #c3c4c7;
+}
+
+/* =============================================
+   Custom CSS Editor
+   ============================================= */
+.fab-custom-css-editor {
+	width: 100%;
+	max-width: 600px;
+	min-height: 140px;
+	font-family: 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+	font-size: 13px;
+	line-height: 1.6;
+	padding: 12px 14px;
+	background: #1e1e2e;
+	color: #cdd6f4;
+	border: 1px solid #45475a;
+	border-radius: var(--fab-radius-sm);
+	tab-size: 4;
+	resize: vertical;
+	box-sizing: border-box;
+	transition: border-color .15s, box-shadow .15s;
+}
+
+.fab-custom-css-editor:focus {
+	outline: none;
+	border-color: var(--fab-primary);
+	box-shadow: 0 0 0 2px var(--fab-primary-light);
+}
+
+.fab-custom-css-editor::placeholder {
+	color: #6c7086;
+}
+
+/* =============================================
+   Utility
+   ============================================= */
+.fab-hide {
+	display: none;
+}
+
+/* =============================================
+   Meta Box Fields (post editor)
+   ============================================= */
+.fab-meta-main {
+	padding: 10px 0;
+}
+
+.fab-meta-control {
+	margin: 15px 0;
+}
+
+.fab-label {
+	min-width: 250px;
+	display: inline-block;
+	font-weight: 600;
+}
+
+.fab-small-description {
+	display: block;
+	max-width: 220px;
+	font-size: 12px;
+	color: var(--fab-text-muted);
+	margin-top: 4px;
+}
+
+body .fab-meta-field {
+	min-width: 280px;
+	border-radius: 0px !important;
+}
+
+/* =============================================
+   Submit Button Override
+   ============================================= */
+.fab-wrap .submit input[type="submit"],
+.fab-wrap .submit .button-primary {
+	background: var(--fab-primary);
+	border-color: var(--fab-primary);
+	color: #fff;
+	padding: 8px 28px;
+	height: auto;
+	font-size: 13px;
+	font-weight: 600;
+	border-radius: var(--fab-radius-sm);
+	box-shadow: 0 1px 2px rgba(56,88,233,.25);
+	transition: all .15s;
+}
+
+.fab-wrap .submit input[type="submit"]:hover,
+.fab-wrap .submit .button-primary:hover {
+	background: var(--fab-primary-hover);
+	border-color: var(--fab-primary-hover);
+	box-shadow: 0 2px 6px rgba(56,88,233,.3);
+}
+
+.fab-wrap .submit input[type="submit"]:focus,
+.fab-wrap .submit .button-primary:focus {
+	box-shadow: 0 0 0 2px var(--fab-primary-light), 0 1px 2px rgba(56,88,233,.25);
+}
+
+/* =============================================
+   Responsive
+   ============================================= */
+
+/* Tablet & small screens */
+@media (max-width: 960px) {
+	.fab-fancy-select {
+		min-width: 100%;
+		max-width: 100%;
+	}
+
+	.fab-pages-selector {
+		max-width: 100%;
+	}
+
+	.fab-custom-css-editor {
+		max-width: 100%;
+	}
+
+	#wp-fab_news_title-wrap {
+		max-width: 100%;
+	}
+}
+
+/* Mobile screens (WordPress admin breakpoint) */
+@media (max-width: 782px) {
+	/* Admin Header */
+	.fab-admin-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+		padding: 16px;
+		margin: 10px 0 16px;
+	}
+
+	.fab-admin-header-inner {
+		gap: 12px;
+	}
+
+	.fab-header-icon {
+		width: 40px;
+		height: 40px;
+		font-size: 22px;
+	}
+
+	.fab-admin-title {
+		font-size: 18px;
+	}
+
+	.fab-admin-subtitle {
+		font-size: 12px;
+	}
+
+	/* Live Preview */
+	.fab-preview-wrapper {
+		position: relative;
+		top: 0;
+		margin-bottom: 16px;
+	}
+
+	.fab-live-preview {
+		font-size: 12px !important;
+		padding: 8px 30px 8px 12px !important;
+	}
+
+	.fab-live-preview-close {
+		right: 8px;
+	}
+
+	/* Cards */
+	.fab-card-header {
+		padding: 12px 16px;
+	}
+
+	.fab-card-body {
+		padding: 8px 16px 16px;
+	}
+
+	/* Form Tables */
+	.fab-wrap .form-table,
+	.fab-wrap .form-table tbody,
+	.fab-wrap .form-table tr,
+	.fab-wrap .form-table th,
+	.fab-wrap .form-table td {
+		display: block;
+		width: 100%;
+	}
+
+	.fab-wrap .form-table th {
+		padding: 12px 0 4px;
+		font-size: 14px;
+	}
+
+	.fab-wrap .form-table td {
+		padding: 8px 0 16px;
+	}
+
+	.fab-wrap .form-table tr {
+		border-bottom: 1px solid var(--fab-border-light);
+		padding-bottom: 8px;
+	}
+
+	/* Fancy Select */
+	.fab-fancy-select {
+		min-width: 100%;
+	}
+
+	.fab-fancy-select-trigger {
+		padding: 12px;
+	}
+
+	.fab-fancy-select-icon {
+		width: 32px;
+		height: 32px;
+	}
+
+	.fab-fancy-select-label {
+		font-size: 14px;
+	}
+
+	.fab-fancy-select-options {
+		max-height: 200px;
+	}
+
+	.fab-fancy-select-option {
+		padding: 12px;
+	}
+
+	/* Color Fields */
+	.fab-color-field {
+		width: 100%;
+		max-width: 180px;
+	}
+
+	.fab-color-text {
+		flex: 1;
+		width: auto;
+	}
+
+	/* Padding Fields */
+	.fab-padding-field {
+		max-width: 100%;
+	}
+
+	.fab-padding-inputs {
+		gap: 8px;
+	}
+
+	.fab-padding-input-group {
+		flex: 1;
+		min-width: 55px;
+	}
+
+	.fab-padding-input {
+		width: 100%;
+		min-width: 0;
+	}
+
+	.fab-padding-link-btn {
+		flex-shrink: 0;
+	}
+
+	/* Range Fields */
+	.fab-range-field {
+		max-width: 100%;
+		flex-wrap: wrap;
+	}
+
+	.fab-range-field input[type="range"] {
+		min-width: 0;
+		width: 100%;
+	}
+
+	/* Page Selector */
+	.fab-pages-selector {
+		max-width: 100%;
+	}
+
+	.fab-pages-list {
+		max-height: 200px;
+	}
+
+	/* Close Icon Field */
+	.fab-close-icon-field {
+		flex-wrap: wrap;
+	}
+
+	/* Custom CSS Editor */
+	.fab-custom-css-editor {
+		max-width: 100%;
+		min-height: 120px;
+		font-size: 12px;
+	}
+
+	/* WYSIWYG */
+	#wp-fab_news_title-wrap {
+		max-width: 100%;
+	}
+
+	/* Meta Box */
+	.fab-label {
+		min-width: 100%;
+		margin-bottom: 6px;
+	}
+
+	body .fab-meta-field {
+		min-width: 100%;
+		width: 100%;
+	}
+
+	/* Submit Button */
+	.fab-wrap .submit {
+		padding-top: 8px;
+	}
+
+	.fab-wrap .submit input[type="submit"] {
+		width: 100%;
+		padding: 12px 20px;
+		font-size: 14px;
+	}
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+	.fab-admin-header {
+		padding: 12px;
+	}
+
+	.fab-header-icon {
+		width: 36px;
+		height: 36px;
+		font-size: 18px;
+		border-radius: 8px;
+	}
+
+	.fab-admin-title {
+		font-size: 16px;
+	}
+
+	.fab-version-badge {
+		font-size: 10px;
+		padding: 3px 8px;
+	}
+
+	.fab-card-header {
+		padding: 10px 12px;
+	}
+
+	.fab-card-body {
+		padding: 8px 12px 12px;
+	}
+
+	.fab-card-title {
+		font-size: 13px;
+	}
+
+	.fab-padding-inputs {
+		flex-wrap: wrap;
+	}
+
+	.fab-padding-input-group {
+		flex: 0 0 calc(50% - 20px);
+	}
+
+	.fab-padding-link-btn {
+		margin-top: 8px;
+	}
+
+	.fab-fancy-select-trigger {
+		padding: 10px;
+		gap: 8px;
+	}
+
+	.fab-fancy-select-icon {
+		width: 28px;
+		height: 28px;
+	}
+
+	.fab-fancy-select-label {
+		font-size: 13px;
+	}
+}
