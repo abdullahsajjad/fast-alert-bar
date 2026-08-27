@@ -1,0 +1,291 @@
+# Copyright (C) 2026 Abdullah Sajjad
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Alert Bar 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fast-alert-bar\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-27T22:06:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fast-alert-bar\n"
+
+#. Plugin Name of the plugin
+#: fast-alert-bar.php
+msgid "Fast Alert Bar"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fast-alert-bar.php
+msgid "https://github.com/abdullahsajjad/fast-alert-bar"
+msgstr ""
+
+#. Description of the plugin
+#: fast-alert-bar.php
+msgid "A lightweight, fast, and beautifully designed alert bar plugin for WordPress. Display customizable notification banners with live preview, custom styling, and responsive design."
+msgstr ""
+
+#. Author of the plugin
+#: fast-alert-bar.php
+msgid "Abdullah Sajjad"
+msgstr ""
+
+#. Author URI of the plugin
+#: fast-alert-bar.php
+msgid "https://github.com/abdullahsajjad"
+msgstr ""
+
+#: admin/class-fab-admin.php:95
+msgid "Settings"
+msgstr ""
+
+#: admin/class-fab-admin.php:110
+#: admin/class-fab-admin.php:111
+#: admin/class-fab-admin.php:165
+#: admin/templates/fab-admin-display.php:39
+msgid "Alert Bar"
+msgstr ""
+
+#: admin/class-fab-admin.php:122
+msgid "Design — Alert Bar"
+msgstr ""
+
+#: admin/class-fab-admin.php:123
+msgid "Design"
+msgstr ""
+
+#: admin/class-fab-admin.php:131
+msgid "Advanced — Alert Bar"
+msgstr ""
+
+#: admin/class-fab-admin.php:132
+msgid "Advanced"
+msgstr ""
+
+#: admin/class-fab-admin.php:220
+msgid "Feature in Alert Bar"
+msgstr ""
+
+#: admin/class-fab-admin.php:225
+msgid "Enable to display this post in the alert bar"
+msgstr ""
+
+#: admin/class-fab-admin.php:228
+msgid "Custom Title"
+msgstr ""
+
+#: admin/class-fab-admin.php:230
+msgid "Add a custom title to display in the alert bar instead of the post title"
+msgstr ""
+
+#: admin/class-fab-admin.php:233
+msgid "Set Expiry Date"
+msgstr ""
+
+#: admin/class-fab-admin.php:238
+msgid "Enable to add an expiry date"
+msgstr ""
+
+#: admin/class-fab-admin.php:241
+msgid "Expiry Date & Time"
+msgstr ""
+
+#: admin/class-fab-admin.php:244
+msgid "Set Expiry Date & Time"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:66
+msgid "General Settings"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:73
+msgid "Enable Alert Bar"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:81
+msgid "Alert Content"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:89
+msgid "Background Color"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:97
+msgid "Text Color"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:105
+msgid "Font Size"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:113
+msgid "Padding"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:121
+msgid "Close Icon"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:129
+msgid "Bar Position"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:137
+msgid "Display On"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:153
+msgid "Custom CSS"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:191
+msgid "Turn the alert bar on or off. When disabled, the bar will not appear on your site."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:214
+msgid "Enter the alert bar content. Supports bold, italic, links, and text color."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:263
+msgid "Set the font size of the alert bar text (10px - 32px)."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:281
+msgid "Top"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:285
+msgid "Right"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:289
+msgid "Bottom"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:293
+msgid "Left"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:296
+msgid "Link values"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:300
+msgid "Set padding in pixels. Click the link icon to sync all values."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:320
+msgid "Change Icon"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:322
+#: admin/includes/class-fab-settings.php:324
+msgid "Reset to Default"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:327
+msgid "Upload a custom close icon (SVG or PNG recommended, 20x20px). Leave empty for the default icon."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:344
+#: admin/includes/class-fab-settings.php:356
+msgid "Before Header"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:344
+#: admin/includes/class-fab-settings.php:352
+msgid "After Header"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:361
+msgid "Select where the alert bar appears relative to the header."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:375
+msgid "Site Wide (All Pages)"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:379
+msgid "Specific Pages Only"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:383
+msgid "Homepage Only"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:411
+msgid "Choose where to display the alert bar."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:433
+msgid "Search pages and posts..."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:437
+msgid "Pages"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:449
+msgid "Posts"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:461
+msgid "Select All"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:463
+msgid "Deselect All"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:466
+msgid "Select the pages and posts where the alert bar should appear."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:479
+msgid "/* e.g. */"
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:482
+msgid "Add custom CSS to style the alert bar. The bar uses the class .fab-alert-bar and the close button uses .fab-alert-bar-close."
+msgstr ""
+
+#: admin/includes/class-fab-settings.php:497
+msgid "Enable to delete plugin data on Uninstall."
+msgstr ""
+
+#: admin/templates/fab-admin-display.php:40
+msgid "Design and configure your site-wide alert bar."
+msgstr ""
+
+#: admin/templates/fab-admin-display.php:50
+msgid "Live Preview"
+msgstr ""
+
+#: admin/templates/fab-admin-display.php:81
+#: admin/templates/fab-advanced-display.php:50
+msgid "Save Changes"
+msgstr ""
+
+#: admin/templates/fab-advanced-display.php:22
+msgid "Advanced Settings"
+msgstr ""
+
+#: admin/templates/fab-advanced-display.php:23
+msgid "Data management and advanced options."
+msgstr ""
+
+#: admin/templates/fab-advanced-display.php:35
+msgid "Data Management"
+msgstr ""
+
+#: admin/templates/fab-advanced-display.php:41
+msgid "Remove Plugin Data"
+msgstr ""
+
+#: public/class-fab-public.php:128
+msgid "Dismiss alert"
+msgstr ""
