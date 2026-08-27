@@ -2,13 +2,13 @@
 Contributors: abdullahsajjad
 Tags: alert bar, notification bar, announcement bar, header bar, notice
 Requires at least: 5.0
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 7.1
 Stable tag: 1.0.0
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A lightweight, fast, and beautifully designed alert bar plugin for WordPress. Display customizable notification banners with live preview and responsive design.
+A lightweight, fast alert bar for WordPress. Show customizable notification banners with live preview and responsive design.
 
 == Description ==
 

@@ -132,7 +132,7 @@ class FAB_Public {
 		$custom_css = $fab_settings['custom_css'] ?? '';
 		if ( ! empty( trim( $custom_css ) ) ) :
 		?>
-		<style id="fab-alert-bar-custom-css"><?php echo wp_strip_all_tags( $custom_css ); ?></style>
+		<style id="fab-alert-bar-custom-css"><?php echo wp_strip_all_tags( $custom_css ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS cannot be escaped without breaking selectors; value is wp_strip_all_tags()'d in sanitize_settings_fields() on save. ?></style>
 		<?php endif; ?>
 		<script type="text/javascript">
 			(function(){

@@ -13,6 +13,10 @@
  * @subpackage Fast_Alert_Bar/includes
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * The core plugin class.
  *
@@ -75,7 +79,6 @@ class FAB_Core {
 		$this->plugin_name = 'fast-alert-bar';
 
 		$this->load_dependencies();
-		$this->set_locale();
 		$this->define_admin();
 		$this->define_public_hooks();
 	}
@@ -86,7 +89,6 @@ class FAB_Core {
 	 * Include the following files that make up the plugin:
 	 *
 	 * - FAB_Loader. Orchestrates the hooks of the plugin.
-	 * - FAB_i18n. Defines internationalization functionality.
 	 * - FAB_Admin. Defines all hooks for the admin area.
 	 * - FAB_Public. Defines all hooks for the public side of the site.
 	 *
@@ -108,7 +110,6 @@ class FAB_Core {
 		 * The class responsible for defining internationalization functionality
 		 * of the plugin.
 		 */
-		require_once FAB_PLUGIN_PATH . 'includes/class-fab-i18n.php';
 
 		/**
 		 * The class responsible for defining all actions that occur in the admin area.
@@ -129,19 +130,6 @@ class FAB_Core {
 		$this->loader = new FAB_Loader();
 	}
 
-	/**
-	 * Define the locale for this plugin for internationalization.
-	 *
-	 * Uses the FAB_i18n class in order to set the domain and to register the hook
-	 * with WordPress.
-	 *
-	 * @since    1.0.0
-	 * @access   private
-	 */
-	private function set_locale() {
-		$plugin_i18n = new FAB_i18n();
-		$this->loader->add_action( 'plugins_loaded', $plugin_i18n, 'load_plugin_textdomain' );
-	}
 
 	/**
 	 * Define and register all the functionality related to admin area

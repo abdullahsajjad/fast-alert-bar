@@ -49,7 +49,7 @@ settings_errors();
 			<span class="dashicons dashicons-visibility"></span>
 			<?php esc_html_e( 'Live Preview', 'fast-alert-bar' ); ?>
 		</div>
-		<style id="fab-preview-custom-css"><?php echo wp_strip_all_tags( $custom_css ); ?></style>
+		<style id="fab-preview-custom-css"><?php echo wp_strip_all_tags( $custom_css ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS cannot be escaped without breaking selectors; value is wp_strip_all_tags()'d in sanitize_settings_fields() on save. ?></style>
 		<div id="fab-live-preview"
 		     class="fab-live-preview fab-alert-bar"
 		     style="background-color:<?php echo esc_attr( $bg_color ); ?>;color:<?php echo esc_attr( $txt_color ); ?>;font-size:<?php echo esc_attr( $font_size ); ?>px;padding:<?php echo esc_attr( $padding_top ); ?>px <?php echo esc_attr( $padding_right ); ?>px <?php echo esc_attr( $padding_bottom ); ?>px <?php echo esc_attr( $padding_left ); ?>px;">
